@@ -1,5 +1,7 @@
 # Eminence Strategy: Digital Reputation Intelligence
 
+![Dashboard Preview](dashboard/assets/screenshot.png)
+
 A full-stack, data-driven reputation intelligence dashboard built to analyze and visualize digital mentions of ICICI Prudential AMC. This project demonstrates an end-to-end pipeline covering data ingestion, Large Language Model (LLM) classification, and interactive data visualization.
 
 ## 🚀 Overview
