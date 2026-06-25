@@ -1,0 +1,337 @@
+﻿Total rows: 101
+Row 2: SOURCE=BW BusinessWorld | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=1016871
+  TITLE: ICICI Prudential Mutual Fund Launches Two Offerings Under The iSIF Segment
+
+Row 3: SOURCE=The Economic Times | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Best Fund Managers 2025: Top wealth creators who mastered the balance between risk and returns
+
+Row 4: SOURCE=CNBC-TV18 | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=16655916
+  TITLE: A hybrid mutual fund has turned Γé╣1,000 monthly SIP into over Γé╣4 crore in 26 years
+
+Row 5: SOURCE=The Economic Times | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=23778251
+  TITLE: How to invest for a balanced portfolio this Diwali? 7 experts offer help
+
+Row 6: SOURCE=The Economic Times | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=62646070
+  TITLE: NFO Update: ICICI Prudential Mutual Fund launches Nifty Private Bank Index Fund
+
+Row 7: SOURCE=None | SENTIMENT=Negative | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 8: SOURCE=Play Store | SENTIMENT=Positive | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Digital Experience
+
+Row 9: SOURCE=Moneycontrol.com | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=313329
+  TITLE: Active vs passive multi-asset funds: WhatΓÇÖs the difference and how should investors choose?
+
+Row 10: SOURCE=Equitymaster.com | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=3725013
+  TITLE: 3 Mutual Funds That are Down Less Than 5% in the Market Downturn
+
+Row 11: SOURCE=LinkedIn | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 12: SOURCE=Shiksha.com | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=18307950
+  TITLE: Best MBA Colleges in Kalyan: Courses, Fees, Admission, Entrance Exams, Placements
+
+Row 13: SOURCE=LinkedIn | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 14: SOURCE=Moneycontrol.com | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=12772308
+  TITLE: Defence theme still has firepower but it is no longer a blind bet, say experts
+
+Row 15: SOURCE=ET Now | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=11145929
+  TITLE: EXCLUSIVE | If AI trade cracks, can Indian markets outperform? ICICI Prudential's S Naren explains
+
+Row 16: SOURCE=reddit.com/r/mutualfunds | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Has RBI removed the limits in foreign funds? I believe ICICI Prudential NASDAQ fund is open for investment. Can anyone please check?
+I can see there is no tracking error.
+
+Row 17: SOURCE=News18 | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=121388
+  TITLE: Multi-Asset Funds Or Aggressive Hybrid Funds: Who Outperformed Over 10 Years?
+
+Row 18: SOURCE=LinkedIn | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 19: SOURCE=None | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 20: SOURCE=The Hindu Business Line | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=5621019
+  TITLE: Retail investors continue to bet big on ETFs
+
+Row 21: SOURCE=CNBC-TV18 | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=14580306
+  TITLE: This mutual fund has turned a Γé╣10,000 monthly SIP into nearly Γé╣10 lakh in 5 years
+
+Row 22: SOURCE=Dailyhunt | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: SEBI Gives Green Light To ICICI Prudential AMC's Mega IPO; 49 Million Shares On Offer
+
+Row 23: SOURCE=Play Store | SENTIMENT=Negative | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Digital Experience
+
+Row 24: SOURCE=Dailyhunt | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=5814639
+  TITLE: Top High-Return Small Cap Mutual Funds in India
+
+Row 25: SOURCE=The Financial Express | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=16655916
+  TITLE: Best low-cost retirement mutual fund: THIS ICICI Pru fund tops 1, 3 and 5-year return charts
+
+Row 26: SOURCE=Business Today | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=33585792
+  TITLE: ICICI Prudential MF launches conglomerate-focused equity scheme
+
+Row 27: SOURCE=LinkedIn | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 28: SOURCE=Play Store | SENTIMENT=Positive | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Digital Experience
+
+Row 29: SOURCE=Mouthshut | SENTIMENT=Negative | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Customer Support
+
+Row 30: SOURCE=CNBC-TV18 | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=245580
+  TITLE: From pharmaceuticals to software and healthcare, where S Naren sees opportunity now
+
+Row 31: SOURCE=The Financial Express | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=8740784
+  TITLE: Best multi cap mutual funds to invest in 2025
+
+Row 32: SOURCE=The Economic Times | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=12220656
+  TITLE: 35 equity mutual funds complete over 25 years in 2025. How much returns did they offer?
+
+Row 33: SOURCE=None | SENTIMENT=Negative | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 34: SOURCE=Business Standard | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=30113088
+  TITLE: Midcaps to Hybrids: Inside ICICI Prudential's new iSIF Long-Short funds
+
+Row 35: SOURCE=reddit.com/r/mutualfunds | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=21902499
+  TITLE: Questions regarding ICICI Prudential Mutual Fund heads S. Naren statement !!
+Hello Folks,
+
+I recently came across this X post summarizing statements by S. Naren, the head of ICICI Prudential Mutual Fund. He mentioned that Indian markets are at insane valuations, and that a ΓÇ£lost decadeΓÇ¥ might come. During the ΓÇ£lost decadeΓÇ¥ from 1994 to 2004, returns were very weak despite the optimism of the time. Do we feel that there is another crash coming? What are your thoughts on this? I would be delighted if veteran investors could share their opinions. Thank you
+
+Here is the link https://x.com/TheClubJunto/status/1956422671027105937
+
+Row 36: SOURCE=Dailyhunt | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=6767237
+  TITLE: Best Mutual Funds to Invest in December 2025
+
+Row 37: SOURCE=LinkedIn | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: ALT InvestorALT Investor
+3,925 followers3,925 followers
+2mo ΓÇó Edited ΓÇó  2 months ago ΓÇó Edited ΓÇó Visible to anyone on or off LinkedIn
+
+Follow
+
+We are back with another insightful podcast! This time, Ankur Jhaveri goes into a deep conversation with Manish Banthia, Chief Investment Officer of Fixed Income at ICICI Prudential AMC Ltd, on the intricacies of debt mutual funds and the importance of asset allocation. 
+
+During the podcast, Manish emphasized the need for retail investors to understand economic cycles and make informed decisions about their portfolios. 
+
+The discussion went on to cover the current state of hashtag#gold and hashtag#silver investments, the role of arbitrage funds, and the risks associated with fixed-income investments. Manish also provided valuable insights into how investors can navigate the market and optimize their returns.
+
+Row 38: SOURCE=reddit.com/r/IndiaInvestments | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=12772308
+  TITLE: I recently started my first job. And yes emergency fund and insurance are my priority.
+
+Currently I try to invest 30k monthly in the following MFs
+
+Parag Parikh Flexi Cap Fund Direct Growth - 10k
+
+Motilal Oswal Large Cap Fund Direct Growth - 5k
+
+ICICI Prudential Large Cap Fund Direct Growth - 5k
+
+Motilal Oswal Midcap Fund Direct Growth - 5k
+
+Edelweiss US Technology Equity FoF Direct Growth - 5k
+
+How is this fund allocation and how can I improve.
+
+Row 39: SOURCE=The Financial Express | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=343822
+  TITLE: Demand recovery to shape growth outlook in new year
+
+Row 40: SOURCE=reddit.com/r/MutualfundsIndia | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=10617726
+  TITLE: None
+
+Row 41: SOURCE=None | SENTIMENT=Positive | DRIVER=None | SUBDRIVER=None | REACH=5345612
+  TITLE: None
+
+Row 42: SOURCE=LinkedIn | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 43: SOURCE=The Economic Times | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=801433
+  TITLE: Dividend stock investing: How ICICI Prudential MF's Mittul Kalawadia balances growth with yields
+
+Row 44: SOURCE=LinkedIn | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 45: SOURCE=MSN India | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: ICICI Pru Value Fund: 50X growth in 21 years; Rs 5,000 monthly SIP builds over Rs 1 crore
+
+Row 46: SOURCE=Dailyhunt | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=14973137
+  TITLE: Best ETFs to Invest in India in 2025
+
+Row 47: SOURCE=Obnews | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: A Monthly SIP of Γé╣10,000 in This ICICI Pru Fund Could Have Grown to Γé╣1 Crore Today
+
+Row 48: SOURCE=The Hindu Business Line | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=12220656
+  TITLE: ICICI Pru AMC relieves Sankaran Naren from managing Dynamic Asset Allocation FoF
+
+Row 49: SOURCE=Goodreturns | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=6319982
+  TITLE: Best Mutual Funds: ICICI, HDFC, SBI Nippon Among Consistent Performers In Mid, Small, Large Cap Categories
+
+Row 50: SOURCE=The Financial Express | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=11280189
+  TITLE: Best index funds: Smallcap, midcap and Nifty 50 compared across 3, 5 and 10-year return charts
+
+Row 51: SOURCE=CNBC-TV18 | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=313329
+  TITLE: ICICI Prudential MF launches conglomerate-themed fund; NFO opens in three days
+
+Row 52: SOURCE=Zee Business | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=58845
+  TITLE: Top 7 largecap mutual funds; know how much return top fund has given in 5 years
+
+Row 53: SOURCE=None | SENTIMENT=Negative | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 54: SOURCE=Dailyhunt | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=7020100
+  TITLE: Best Performing Low-Risk Mutual Funds for 2025
+
+Row 55: SOURCE=Moneycontrol.com | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=14973137
+  TITLE: After the midcap mania, market experts bet on largecaps for next round of alpha
+
+Row 56: SOURCE=Zee Business | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=189838
+  TITLE: Top 7 Large & Midcap Mutual Funds in 5 Years: Rs 16,00,000 lump sum investment in No. 1 scheme has led to Rs 60.3 lakh wealth
+
+Row 57: SOURCE=Equitymaster.com | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=347930
+  TITLE: 2026 Watchlist: 3 High-Performing Multi Cap Mutual Funds
+
+Row 58: SOURCE=The Economic Times | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=25558809
+  TITLE: Nifty Next 50: Can this be your next move in largecap investing
+
+Row 59: SOURCE=The Times of India | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=7749939
+  TITLE: How to be a value investor when Nifty is at 26,000, Sensex at 85,000: Guide to finding value when the market looks pricey
+
+Row 60: SOURCE=CNBC-TV18 | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Why ICICI Pru's Chintan Haria believes SIPs and passive funds will stay in focus in 2026
+
+Row 61: SOURCE=Play Store | SENTIMENT=Negative | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Digital Experience
+
+Row 62: SOURCE=Money9live | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=2033792
+  TITLE: S. Naren αñòαñ╛ Market Forecast, αñ£αñ╛αñ¿αÑçαñé αñ¼αñ╛αñ£αñ╛αñ░ αñòαÑï αñ▓αÑçαñòαñ░ αñòαÑìαñ»αñ╛ αñ╣αÑê αñ░αñ╛αñ» αñöαñ░ αñ¿αñ┐αñ╡αÑçαñ╢αñòαÑïαñé αñòαÑÇ αñòαÑìαñ»αñ╛ αñ╣αÑï αñ╕αÑìαñƒαÑìαñ░αÑêαñƒαÑçαñ£αÑÇ?
+
+Row 63: SOURCE=Angel One | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=16655916
+  TITLE: Best Gold ETFs in India in August 2025 Based on 5yr CAGR
+
+Row 64: SOURCE=The Economic Times | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=12772308
+  TITLE: 18 equity mutual funds gave over 30% returns since last Ganesh Chaturthi
+
+Row 65: SOURCE=Fortune India | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Best Investments 2026: The best debt fund manager
+
+Row 66: SOURCE=Zee Business | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=41256
+  TITLE: Top 6 MF Schemes in 3 Years: These largecap, midcap, smallcap funds have beaten benchmarks with up to 21% returns; see list
+
+Row 67: SOURCE=reddit.com/r/MutualfundsIndia | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=347930
+  TITLE: None
+
+Row 68: SOURCE=None | SENTIMENT=Negative | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 69: SOURCE=Play Store | SENTIMENT=Negative | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Digital Experience
+
+Row 70: SOURCE=Play Store | SENTIMENT=Negative | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Digital Experience
+
+Row 71: SOURCE=Obnews | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=3531794
+  TITLE: Best SIP Plans in India for Beginners: Low Risk, High Returns Options
+
+Row 72: SOURCE=BW BusinessWorld | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=285637
+  TITLE: Icici Prudential Asset Management Company Inaugurates New Office At Gift City; Announces India- Focused Fund For Global Investors
+
+Row 73: SOURCE=newspointapp | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=12220656
+  TITLE: 12 equity mutual funds with over Rs 1,000 NAV deliver over 15% CAGR since inception
+
+Row 74: SOURCE=The Economic Times | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=12220656
+  TITLE: Best gilt mutual funds to invest in November 2025
+
+Row 75: SOURCE=The Economic Times | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=347930
+  TITLE: All the risk now lies with investors, warns ICICI Prudential AMCΓÇÖs Sankaran Naren
+
+Row 76: SOURCE=CNBC-TV18 | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=11569309
+  TITLE: Why ICICI Pru MFΓÇÖs Chintan Haria believes itΓÇÖs time to look at quality smart beta investing
+
+Row 77: SOURCE=LinkedIn | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: He will be sharing his insights on ΓÇ£Indian Opportunities Amid Global Uncertainties.ΓÇ¥ on Saturday, 29th November'25. 
+
+Row 78: SOURCE=newspointapp | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=25084627
+  TITLE: 50% US tariffs will change: A. Shah, ICICI Pru AMC
+
+Row 79: SOURCE=Moneycontrol.com | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=8244574
+  TITLE: ICICI Pru Passive Multi-Asset FoF to be "grandfathered"; new Investments to stop from January 27
+
+Row 80: SOURCE=CNBC-TV18 | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=2115326
+  TITLE: ICICI Prudential AMC turns constructive on equities, sees opportunity after market correction
+
+Row 81: SOURCE=MSN India | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=6319982
+  TITLE: Best SBI equity funds that shine across 10, 15 and 20 years ΓÇö hereΓÇÖs how they ranked
+
+Row 82: SOURCE=reddit.com/r/mutualfunds | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Questions regarding ICICI Prudential Mutual Fund heads S. Naren statement !!
+Hello Folks,
+
+I recently came across this X post summarizing statements by S. Naren, the head of ICICI Prudential Mutual Fund. He mentioned that Indian markets are at insane valuations, and that a ΓÇ£lost decadeΓÇ¥ might come. During the ΓÇ£lost decadeΓÇ¥ from 1994 to 2004, returns were very weak despite the optimism of the time. Do we feel that there is another crash coming? What are your thoughts on this? I would be delighted if veteran investors could share their opinions. Thank you
+
+Here is the link https://x.com/TheClubJunto/status/1956422671027105937
+
+Row 83: SOURCE=Moneycontrol.com | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=14026100
+  TITLE: MC EXCLUSIVE India is an infinite market at the right price: ICICI Pru AMC's Nimesh Shah bets on scale over margins
+
+Row 84: SOURCE=reddit.com/r/mutualfunds | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Is ICICI Prudential Bluechip Fund and ICICI Prudential Large cap fund the same?
+I wanted to invest in ICICI Prudential Bluechip fund but couldn't find it on Zerodha Kite. I read somewhere that it was renamed to ICICI Prudential Large cap some time back. Can anyone confirm this if they're the same fund so I don't invest in the wrong one. yes
+
+Row 85: SOURCE=newspointapp | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=7749939
+  TITLE: Passive investing now a core strategy for portfolio building: ICICI Pru expert
+
+Row 86: SOURCE=Upstox | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=6268740
+  TITLE: 3 equity ETFs deliver 32% to 41% CAGR in 5 years: Key points to know
+
+Row 87: SOURCE=MSN India | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=656461
+  TITLE: SIF in focus: ICICI Pru MF floats iSIF Equity Ex-Top 100 Long-Short Fund, iSIF Hybrid Long-Short Fund
+
+Row 88: SOURCE=MSN India | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=7749939
+  TITLE: Which sectors could drive the next market rally? ICICI Prudential AMC's Rajat Chandak explains
+
+Row 89: SOURCE=reddit.com/r/MutualfundsIndia | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=246890
+  TITLE: None
+
+Row 90: SOURCE=Business Today | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=380254
+  TITLE: Where are the best risk-reward opportunities for the next 12 months? Anand Shah of ICICI Prudential AMC explains
+
+Row 91: SOURCE=Business Today | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Child funds compared: ICICI leads with 14%+ 5-year CAGR, SBI trails with 12%; what should you choose
+
+Row 92: SOURCE=Business Today | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=14026100
+  TITLE: Which sectors could drive the next market rally? ICICI Prudential AMCΓÇÖs Rajat Chandak explains
+
+Row 93: SOURCE=None | SENTIMENT=Negative | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 94: SOURCE=Obnews | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=2555786
+  TITLE: Experts Predict Long-Term Shine in Silver: ICICI Prudential AMC Explains Why It Still Holds Strong
+
+Row 95: SOURCE=Angel One | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=5814639
+  TITLE: 3 Best Performing Large Cap Mutual Funds with Up to 24% Annualised Returns Over 5 Years
+
+Row 96: SOURCE=Zee Business | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=259919
+  TITLE: ICICI Prudential Active Momentum NFO opens: Minimum investment, fund managers, key details
+
+Row 97: SOURCE=None | SENTIMENT=Negative | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 98: SOURCE=Fortune India | SENTIMENT=positive | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: Best Investments 2026: The top-performing debt funds
+
+Row 99: SOURCE=The Economic Times | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=5551704
+  TITLE: ICICI Prudential MFΓÇÖs top investment strategist shares a ΓÇÿbadΓÇÖ mantra for earning good returns in gold, silver, stocks, and property
+
+Row 100: SOURCE=reddit.com/r/StockMarketIndia | SENTIMENT=neutral | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+
+Row 101: SOURCE=None | SENTIMENT=Negative | DRIVER=None | SUBDRIVER=None | REACH=None
+  TITLE: None
+

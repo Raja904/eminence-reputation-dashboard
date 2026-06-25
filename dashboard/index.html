@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eminence Strategy | Reputation Intelligence</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css?v=10">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand" style="text-align: center; padding-top: 1rem;">
+                <img src="assets/logo-removebg-preview.png" alt="Eminence Strategy" style="max-width: 90%; height: auto; margin-bottom: 0.5rem;">
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-target="overview">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                    Overview
+                </a>
+                <a href="#" class="nav-item" data-target="explorer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                    Content Explorer
+                </a>
+                <a href="#" class="nav-item" data-target="insights">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    Insights
+                </a>
+                <a href="#" class="nav-item" data-target="methodology">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+                    Methodology
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="header-title">
+                    <h1 id="pageTitle">Overview</h1>
+                    <p class="subtitle">ICICI Prudential AMC Digital Mentions Analysis</p>
+                </div>
+                <div class="user-profile">
+                    <div class="avatar" title="CEO Profile">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Overview Section -->
+            <section id="overview" class="view-section active">
+                <div class="kpi-grid">
+                    <div class="kpi-card glass-panel">
+                        <h3>Total Mentions</h3>
+                        <div class="kpi-value" id="totalMentions">-</div>
+                        <p class="kpi-subtext">Analyzed across all sources</p>
+                    </div>
+                    <div class="kpi-card glass-panel">
+                        <h3>Positive Sentiment</h3>
+                        <div class="kpi-value positive-text" id="positiveMentions">-</div>
+                        <p class="kpi-subtext">Brand health indicator</p>
+                    </div>
+                    <div class="kpi-card glass-panel">
+                        <h3>Negative Sentiment</h3>
+                        <div class="kpi-value negative-text" id="negativeMentions">-</div>
+                        <p class="kpi-subtext">Requires attention</p>
+                    </div>
+                    <div class="kpi-card glass-panel">
+                        <h3>Reach Potential</h3>
+                        <div class="kpi-value highlight-text" id="totalReach">-</div>
+                        <p class="kpi-subtext">Total estimated audience</p>
+                    </div>
+                </div>
+
+                <div class="charts-grid">
+                    <div class="chart-container glass-panel">
+                        <h3>Sentiment Distribution</h3>
+                        <canvas id="sentimentChart"></canvas>
+                    </div>
+                    <div class="chart-container glass-panel">
+                        <h3>Reputation Drivers</h3>
+                        <canvas id="driverChart"></canvas>
+                    </div>
+                    <div class="chart-container glass-panel wide-chart">
+                        <h3>Sub-Parameter Breakdown</h3>
+                        <canvas id="subParameterChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Explorer Section -->
+            <section id="explorer" class="view-section hidden">
+                <div class="glass-panel explorer-controls">
+                    <div class="filter-group">
+                        <label>Search Content</label>
+                        <input type="text" id="searchInput" placeholder="Search titles or keywords...">
+                    </div>
+                    <div class="filter-group">
+                        <label>Reputation Driver</label>
+                        <select id="driverFilter">
+                            <option value="all">All Drivers</option>
+                            <option value="Brand Perception">Brand Perception</option>
+                            <option value="User Experience">User Experience</option>
+                            <option value="Responsible Business Practices">Responsible Business Practices</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Sub-Parameter</label>
+                        <select id="subParamFilter">
+                            <option value="all">All Sub-Parameters</option>
+                            <!-- Populated dynamically by JS -->
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Sentiment</label>
+                        <select id="sentimentFilter">
+                            <option value="all">All Sentiments</option>
+                            <option value="positive">Positive</option>
+                            <option value="neutral">Neutral</option>
+                            <option value="negative">Negative</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="glass-panel table-container">
+                    <table id="contentTable">
+                        <thead>
+                            <tr>
+                                <th>Source</th>
+                                <th>Title / Topic</th>
+                                <th>Driver</th>
+                                <th>Sentiment</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <!-- Rows populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Insights Section -->
+            <section id="insights" class="view-section hidden">
+                <div class="insights-grid">
+                    <div class="glass-panel insight-card positive-insight">
+                        <div class="insight-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+                        </div>
+                        <h3>Top Positive Driver</h3>
+                        <p id="topPositiveDriver">Loading...</p>
+                        <div class="insight-detail" id="positiveInsightDetail">Analyzing data to determine primary drivers of positive brand reputation.</div>
+                    </div>
+                    
+                    <div class="glass-panel insight-card negative-insight">
+                        <div class="insight-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M16 16s-1.5-2-4-2-4 2-4 2"/><path d="M9 9h.01"/><path d="M15 9h.01"/></svg>
+                        </div>
+                        <h3>Key Area of Concern</h3>
+                        <p id="topNegativeDriver">Loading...</p>
+                        <div class="insight-detail" id="negativeInsightDetail">Analyzing data to determine primary drivers of negative sentiment.</div>
+                    </div>
+
+                    <div class="glass-panel insight-card neutral-insight wide-card">
+                        <div class="insight-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                        </div>
+                        <h3>Top Discussion Themes</h3>
+                        <div class="themes-list" id="themesList">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Methodology Section -->
+            <section id="methodology" class="view-section hidden">
+                <div class="glass-panel methodology-content">
+                    <h2>Methodology & Approach</h2>
+                    
+                    <div class="methodology-block">
+                        <h3>1. Approach to Data Cleaning & Classification</h3>
+                        <p>Our data pipeline leverages a hybrid approach of deterministic pre-processing followed by advanced Large Language Model (LLM) classification. The initial dataset was audited to identify structure and normalize fields (e.g., standardizing sentiment casing, converting reach metrics to numeric values). Irrelevant records (such as duplicate URLs or off-topic articles like "Top MBA Colleges") were removed algorithmically to preserve data integrity.</p>
+                        <p>Remaining mentions were passed to the classification engine, which was instructed to flag and exclude any mentions irrelevant to ICICI Prudential AMC or the mutual fund industry.</p>
+                    </div>
+
+                    <div class="methodology-block">
+                        <h3>2. Tools, Models, and Frameworks Used</h3>
+                        <ul>
+                            <li><strong>Mistral AI (mistral-small-latest):</strong> Utilized as the primary semantic classification engine. The LLM was configured with a zero-shot prompt outlining the strict 3-Driver / 8-Sub-parameter framework provided by Eminence Strategy Consulting.</li>
+                            <li><strong>Python Data Stack (Pandas):</strong> Used for data ingestion, deduplication, JSON serialization, and output generation.</li>
+                            <li><strong>Rule-Based Fallback Classifier:</strong> Implemented as a resilience measure to gracefully handle LLM rate limits. It maps specific industry keywords (e.g., "NFO", "SEBI", "SIP", "Play Store") to the official framework.</li>
+                            <li><strong>Vanilla Web Stack (HTML/CSS/JS) + Chart.js:</strong> The dashboard is entirely static and client-side, designed to run cleanly without a complex backend, ensuring portability and high performance.</li>
+                        </ul>
+                    </div>
+
+                    <div class="methodology-block">
+                        <h3>3. Key Assumptions</h3>
+                        <ul>
+                            <li><strong>Framework Mutually Exclusive:</strong> We assume each mention corresponds primarily to a single Driver and Sub-Parameter. In cases of overlap, the classifier determines the most dominant theme.</li>
+                            <li><strong>Pre-Existing Sentiment Accuracy:</strong> The source dataset provided pre-existing sentiment labels. The LLM was instructed to verify these against the text context, occasionally correcting them if the original label contradicted the actual tone.</li>
+                            <li><strong>Reach as a Proxy for Impact:</strong> "Reach" is treated as an approximate gauge of audience size, though actual readership/engagement per article may vary.</li>
+                        </ul>
+                    </div>
+
+                    <div class="methodology-block">
+                        <h3>4. Limitations of the Solution</h3>
+                        <ul>
+                            <li><strong>Contextual Nuance:</strong> While the LLM is highly capable, very short "Hit Sentences" or highly ambiguous financial jargon could occasionally be misclassified without the full article text.</li>
+                            <li><strong>Static Data Snapshot:</strong> The current dashboard ingests a static JSON payload representing a snapshot in time. Real-time API integration would be required for a live monitoring solution.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="js/app.js?v=10"></script>
+</body>
+</html>
