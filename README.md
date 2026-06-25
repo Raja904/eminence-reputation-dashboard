@@ -41,8 +41,20 @@ The goal of this project is to analyze raw digital mentions (news articles, twee
 
 ## ⚙️ How to Run Locally
 
-### 1. Run the Dashboard (Quickstart)
-The dashboard reads classified data from `output/processed_data.json`. **For this ICICI Prudential AMC case study, the pipeline has already been run and the pre-computed JSON output is included in this repository.** You can view the dashboard immediately without running the AI models.
+### 1. Run the Classification Pipeline
+The data processing pipeline must be run first to ingest raw data, query the LLM, and output the structured JSON file that powers the dashboard.
+
+*(Note: For the ICICI Prudential AMC case study evaluation, the pipeline has already been run and the pre-computed `output/processed_data.json` is included in this repository. You can skip directly to Step 2 if you just want to view the dashboard).*
+
+If you wish to process a new dataset or re-run the classification:
+1. Ensure you have Python installed.
+2. Install dependencies: `pip install -r requirements.txt`
+3. Add your Mistral API key to a `.env` file: `MISTRAL_API_KEY=your_key_here`
+4. Execute all cells in `notebook.ipynb`. 
+5. The pipeline will automatically generate a new `output/processed_data.json` file.
+
+### 2. Run the Dashboard
+Once the `processed_data.json` is generated (or using the pre-computed file), you can view the interactive dashboard.
 
 Since the dashboard fetches the JSON data via AJAX/Fetch API, it must be served over a local web server (opening the HTML file directly in the browser will cause CORS errors).
 
@@ -51,14 +63,6 @@ Open a terminal in the root directory and run:
 python -m http.server 8000
 ```
 Then navigate to `http://localhost:8000/dashboard/` in your browser.
-
-### 2. Run the Classification Pipeline (Optional)
-If you wish to process a new dataset or re-run the LLM classification:
-1. Ensure you have Python installed.
-2. Install dependencies: `pip install -r requirements.txt`
-3. Add your Mistral API key to a `.env` file: `MISTRAL_API_KEY=your_key_here`
-4. Execute all cells in `notebook.ipynb`. 
-5. The pipeline will automatically generate a new `output/processed_data.json` file. Refresh the dashboard to see the updated data.
 
 ## ⚠️ Limitations & Assumptions
 - **Context Length:** Some original articles may be truncated depending on the context window of the LLM.
